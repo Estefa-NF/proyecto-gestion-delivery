@@ -4,25 +4,27 @@ import dinamico.Pedido;
 
 public class MainRuta {
     public static void main(String[] args) {
-        System.out.println("LISTA ENLAZADA SIMPLE ");
+        System.out.println("--- PRUEBAS SEMANA 8: BÚSQUEDA, ORDENAMIENTO E INVERSIÓN ---");
 
         RutaReparto ruta = new RutaReparto();
+        ruta.insertarFinal(new Pedido(30, "Starbucks"));
+        ruta.insertarFinal(new Pedido(10, "Burger King"));
+        ruta.insertarFinal(new Pedido(20, "KFC"));
 
-        Pedido p1 = new Pedido(10, "Burger King");
-        Pedido p2 = new Pedido(20, "KFC");
-        Pedido p3 = new Pedido(30, "Starbucks (VIP)");
-
-        ruta.insertarFinal(p1);
-        ruta.insertarFinal(p2);
-
+        System.out.println("\n[RUTA ORIGINAL]");
         ruta.mostrarRuta();
 
-        System.out.println("ALERTA: NUEVO PEDIDO PRIORITARIO");
-        ruta.insertarInicio(p3);
+
+        System.out.println("\n[BÚSQUEDA]");
+        ruta.buscarPorId(20);
+        ruta.buscarPorId(99);
+
+        System.out.println("\n[ORDENAMIENTO]");
+        ruta.ordenarPorId();
         ruta.mostrarRuta();
 
-        System.out.println("ALERTA: CANCELACIÓN DE CLIENTE");
-        ruta.eliminarPorId(10);
+        System.out.println("\n[INVERSIÓN DE RUTA]");
+        ruta.invertirRuta();
         ruta.mostrarRuta();
     }
 }

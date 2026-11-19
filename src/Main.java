@@ -16,11 +16,11 @@ public class Main {
 
         while (opcion != 6) {
             System.out.println(" MENÚ PRINCIPAL ");
-            System.out.println("1. Ver pedidos pendientes ");
-            System.out.println("2. Ingresar pedido express ");
+            System.out.println("1. Ver pedidos pendientes en el local");
+            System.out.println("2. Ingresar pedido rapido ");
             System.out.println("3. Actualizar estado de un pedido ");
             System.out.println("4. Cancelar un pedido ");
-            System.out.println("5. Ver distancias de zonas ");
+            System.out.println("5. Ver distancias de zonas o lugares ");
             System.out.println("6. Cerrar Turno y Salir");
             System.out.print(" Elige una opción: ");
 
@@ -31,7 +31,7 @@ public class Main {
                     sistema.mostrarPedidosPendientes();
                     break;
                 case 2:
-                    System.out.print("Ingresa el ID del nuevo pedido express: ");
+                    System.out.print("Ingresa el ID del nuevo pedido rapido : ");
                     int id = teclado.nextInt();
                     teclado.nextLine();
                     System.out.print("Ingresa el nombre del restaurante: ");
@@ -47,7 +47,7 @@ public class Main {
                     sistema.actualizarEstadoPedido(idAct, estado);
                     break;
                 case 4:
-                    System.out.print("ID del pedido que el cliente canceló: ");
+                    System.out.print("ID del pedido cancelado por el cliente: ");
                     int idCanc = teclado.nextInt();
                     sistema.cancerlarPedido(idCanc);
                     break;
@@ -55,9 +55,9 @@ public class Main {
                     sistema.mostrarMapaDistancias();
                     break;
                 case 6:
-                    System.out.println("Generando respaldo");
+                    System.out.println("Generando respaldo del pedido");
                     sistema.generarRespaldoRuta();
-                    System.out.println("Cerrando sistema. Buen descanso");
+                    System.out.println("Cerrando sistema del pedido");
                     break;
                 default:
                     System.out.println("Opción inválida. Intenta de nuevo.");

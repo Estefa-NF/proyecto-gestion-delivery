@@ -15,6 +15,10 @@ public class NodoPedido {
         return siguiente;
 
     }
+    public void setPedidoActual(Pedido pedidoActual) {
+        this.pedidoActual = pedidoActual;
+
+    }
     public void setSiguiente(NodoPedido siguiente){
         this.siguiente =siguiente;
     }
