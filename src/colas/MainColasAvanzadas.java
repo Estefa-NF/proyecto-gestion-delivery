@@ -12,7 +12,7 @@ public class MainColasAvanzadas {
         barra.dequeue();
         barra.enqueue(new Pedido(3, "Bembos"));
 
-        System.out.println("\n--- 2. PRUEBA COLA CON PRIORIDAD (1=Normal, 2=Express, 3=VIP) ---");
+        System.out.println("\n2. PRUEBA COLA CON PRIORIDAD (1=Normal, 2=Express, 3=VIP) ");
         ColaPrioridad despachoVIP = new ColaPrioridad();
         despachoVIP.enqueue(new Pedido(10, "Pollo a la Brasa"), 1);
         despachoVIP.enqueue(new Pedido(11, "Sushi VIP"), 3);

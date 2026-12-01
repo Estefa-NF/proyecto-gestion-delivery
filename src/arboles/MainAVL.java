@@ -13,10 +13,10 @@ public class MainAVL {
         avl.insertar(new Pedido(40, "Miraflores - Pendiente"));
         avl.insertar(new Pedido(50, "Cayma - Entregado"));
 
-        System.out.println("=== Recorrido InOrden AVL (ordenado + Factor de Balance) ===");
+        System.out.println(" Recorrido InOrden AVL (ordenado + Factor de Balance) ");
         avl.mostrarInOrden();
 
-        System.out.println("\n=== Eliminar ID 20 y verificar balance ===");
+        System.out.println("\n Eliminar ID 20 y verificar balance ");
         avl.eliminar(20);
         avl.mostrarInOrden();
     }
