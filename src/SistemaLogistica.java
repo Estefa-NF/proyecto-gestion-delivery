@@ -1,5 +1,3 @@
-
-
 // el cerebro
 
 import dinamico.Pedido;

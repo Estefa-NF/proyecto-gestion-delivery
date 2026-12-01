@@ -1,4 +1,4 @@
-//el control
+//el control del cerebro
 import dinamico.Pedido;
 
 import java.util.Scanner;
